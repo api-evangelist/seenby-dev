@@ -64,5 +64,39 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Seenby Analytics is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://seenby.dev
+Seenby Analytics provides lightweight web analytics with AI‑crawler insights, requiring no account or API key. It offers a single‑request installation that tracks visitors, page views, traffic sources, and which search engines or AI assistants read each page. Data is stored in Europe, no cookies or personal identifiers are set, and results are available via a free GET endpoint. The service emphasizes privacy‑first design, GDPR compliance, and easy integration for agents and developers.
+
+**Areas:** Company
+
+## Seenby Analytics on APIs.io
+
+Everything profiled for Seenby Analytics is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/seenby-dev/](https://apis.io/providers/seenby-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- Seenby Analytics API — Web analytics API allowing creation of sites, retrieval of stats, and management of keys without requiring an account.
+
+_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://seenby.dev)
+- [Documentation](https://seenby.dev/docs/api)
+
+## API Evangelist rating
+
+Not yet rated. See [apis.io/providers/seenby-dev/](https://apis.io/providers/seenby-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Seenby Analytics: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/seenby-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
